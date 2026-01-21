@@ -1,0 +1,95 @@
+import Button from "@/components/ui/Button";
+import { Feather } from "@expo/vector-icons";
+import { Link } from "expo-router";
+import React from "react";
+import { Image, Text, TextInput, View } from "react-native";
+
+export default function LoginScreen() {
+  return (
+    <View className="flex-1">
+      <View className="w-full h-80 bg-[#1FA747]">
+        <Image
+          source={require("../../assets/images/auth-screen-line.png")}
+          className="w-full h-full absolute"
+          resizeMode="contain"
+        />
+        <View className="p-6 flex-1 justify-between">
+          <Image
+            source={require("../../assets/images/logo.png")}
+            className="w-32"
+            resizeMode="contain"
+          />
+
+          <View className="flex gap-1">
+            <Text className="text-[32px] text-white font-poppins-semibold">
+              Welcome Back
+            </Text>
+            <Text className="text-[18px] text-white max-w-[320px] opacity-70 font-poppins">
+              Your gateway to secure and efficient crypto trading.
+            </Text>
+          </View>
+        </View>
+      </View>
+
+      <View className="p-6 flex gap-4">
+        <Button
+          title="Google"
+          variant="outline"
+          prefixIcon={
+            <Image
+              source={require("../../assets/images/google-icon.png")}
+              className="w-6 h-6"
+            />
+          }
+        />
+
+        <View className="flex flex-row items-center gap-2">
+          <View className="flex-1 w-full h-[1px] bg-[#B7B7B7]" />
+          <Text className="flex-1 text-[18px] font-poppins w-max">
+            Or login with
+          </Text>
+          <View className="flex-1 w-full h-[1px] bg-[#B7B7B7]" />
+        </View>
+
+        <View className="flex gap-4">
+          {/* Email */}
+          <View className="flex gap-2">
+            <Text className="text-[16px] font-poppins-medium">
+              Email Address
+            </Text>
+            <View className="flex flex-row items-center gap-2 border border-[#B7B7B7] px-4 rounded-lg">
+              <TextInput
+                placeholder="Enter email address"
+                className="flex-1 text-[16px] placeholder:text-[#B7B7B7]/70 font-poppins"
+              />
+              <Feather name="mail" size={24} color="#B7B7B7" />
+            </View>
+          </View>
+
+          {/* Password */}
+          <View className="flex gap-2">
+            <Text className="text-[16px] font-poppins-medium">Password</Text>
+            <View className="flex flex-row items-center gap-2 border border-[#B7B7B7] px-4 rounded-lg">
+              <TextInput
+                placeholder="Enter password"
+                className="flex-1 text-[16px] placeholder:text-[#B7B7B7]/70 font-poppins"
+              />
+              <Feather name="eye" size={24} color="#B7B7B7" />
+            </View>
+            <Link
+              href="../forgot-password"
+              className="text-[14px] font-poppins-medium text-[#1FA747] ml-auto"
+            >
+              Forgot Password?
+            </Link>
+          </View>
+        </View>
+
+        <View>
+          <Button title="Login" />
+          <Text>I agree to the Terms of Service and Privacy Policy.</Text>
+        </View>
+      </View>
+    </View>
+  );
+}
