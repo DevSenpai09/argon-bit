@@ -37,7 +37,7 @@ export default function OnboardingScreen4() {
         <Button
           title="Get Started"
           className="flex-1"
-          onPress={() => router.replace("../onboarding-screen-1")} // Placeholder
+          onPress={() => router.replace("../sign-up")} // Placeholder
         />
       </View>
     </View>
