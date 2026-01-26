@@ -17,11 +17,11 @@ export default function Button({
   ...props
 }: ButtonProps) {
   const baseStyles =
-    "w-full h-16 flex gap-2 flex-row rounded-lg items-center justify-center";
+    "w-full p-3 flex gap-2 flex-row rounded-lg items-center justify-center";
   const primaryStyles = "bg-[#1FA747]";
   const outlineStyles = "border border-[#959595]";
 
-  const textBaseStyles = "text-[20px] font-poppins-semibold text-center";
+  const textBaseStyles = "text-lg font-poppins-semibold text-center";
   const textPrimaryStyles = "text-white";
   const textOutlineStyles = "text-black";
 

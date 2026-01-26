@@ -10,8 +10,8 @@ import { Stack } from "expo-router";
 import * as SplashScreen from "expo-splash-screen";
 import { useEffect, useState } from "react";
 import { View } from "react-native";
-import CustomSplashScreen from "../components/CustomSplashScreen";
 import "../global.css";
+import CustomSplashScreen from "../ui/custom-splash-screen";
 
 // Prevent the splash screen from auto-hiding before asset loading is complete.
 SplashScreen.preventAutoHideAsync();
